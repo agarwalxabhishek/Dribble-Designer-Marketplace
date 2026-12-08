@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dribble — discover independent designers, explore curated fashion and connect with creative talent." />
+  <title>Dribble — Design & Discover</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Dribble home">dribble<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="active" href="#designers">Find Designers</a>
+      <a href="#shop">Explore Store</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-btn" id="loginBtn">Log in</button>
+      <a class="button button-dark" href="#contact">Get in touch <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> THE CREATIVE MARKETPLACE</p>
+        <h1>Good design<br>is <em>never</em> ordinary.</h1>
+        <p class="hero-description">Meet independent designers, discover one-of-a-kind pieces, and bring your next big idea to life.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#designers">Find your designer <span>↗</span></a>
+          <a class="button button-light" href="#shop">Explore the store</a>
+        </div>
+        <div class="hero-proof">
+          <div class="avatar-stack">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=faces" alt="Community member">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces" alt="Community member">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=80&h=80&fit=crop&crop=faces" alt="Community member">
+          </div>
+          <p><strong>2,400+</strong><br><span>creatives in our community</span></p>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-main">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1000&h=1200&fit=crop" alt="Editorial fashion portrait">
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span><span>Made by<br><strong>independent minds</strong></span></div>
+        <div class="floating-note note-bottom"><span class="note-stars">★★★★★</span><strong>Style with a story.</strong><small>Curated, not mass-produced.</small></div>
+        <div class="hero-orbit">D</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>CREATIVITY HAS NO TEMPLATE</span><i>✳</i><span>SHOP INDEPENDENT</span><i>✳</i><span>MAKE SOMETHING MATTER</span><i>✳</i><span>CREATIVITY HAS NO TEMPLATE</span>
+    </section>
+
+    <section class="section section-designers" id="designers">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PEOPLE BEHIND THE WORK</p><h2>Find your creative<br><em>kind of person.</em></h2></div>
+        <p class="section-intro">From bold brand identities to thoughtful spaces, find a creative partner who gets your vision.</p>
+      </div>
+      <div class="toolbar">
+        <div class="filter-tabs" id="designerFilters">
+          <button class="filter-chip selected" data-filter="All">All talent</button>
+          <button class="filter-chip" data-filter="Branding">Branding</button>
+          <button class="filter-chip" data-filter="Fashion">Fashion</button>
+          <button class="filter-chip" data-filter="Interior">Interior</button>
+          <button class="filter-chip" data-filter="Digital">Digital</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="designerSearch" type="search" placeholder="Search designers..." aria-label="Search designers"></label>
+      </div>
+      <div class="designer-grid" id="designerGrid"></div>
+      <p class="empty-state" id="designerEmpty" hidden>No designers match your search. Try another keyword.</p>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="shop-heading">
+        <div><p class="eyebrow">THE DRIBBLE EDIT</p><h2>Pieces with a<br><em>point of view.</em></h2></div>
+        <a class="button button-outline" href="#products">Shop all pieces <span>↗</span></a>
+      </div>
+      <div class="shop-layout">
+        <aside class="shop-sidebar">
+          <h3>Find your fit</h3>
+          <p>Thoughtful finds from independent labels and makers.</p>
+          <div class="category-list" id="productFilters">
+            <button class="category-btn active" data-filter="All"><span>All pieces</span><span>↗</span></button>
+            <button class="category-btn" data-filter="Clothing"><span>Clothing</span><span>↗</span></button>
+            <button class="category-btn" data-filter="Accessories"><span>Accessories</span><span>↗</span></button>
+            <button class="category-btn" data-filter="Footwear"><span>Footwear</span><span>↗</span></button>
+          </div>
+          <div class="sidebar-note"><span>✳</span><strong>Small batches.<br>Big personality.</strong><small>Discover independent design made with intention.</small></div>
+        </aside>
+        <div class="product-area" id="products">
+          <div class="product-grid" id="productGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="how-title"><p class="eyebrow">A BETTER WAY TO CREATE</p><h2>From idea to<br><em>it's a yes.</em></h2></div>
+      <div class="steps">
+        <article class="step"><span>01</span><div class="step-symbol">⌕</div><h3>Explore</h3><p>Browse creative profiles and discover pieces that feel like you.</p></article>
+        <article class="step"><span>02</span><div class="step-symbol">✳</div><h3>Connect</h3><p>Reach out directly and tell a designer what you have in mind.</p></article>
+        <article class="step"><span>03</span><div class="step-symbol">↗</div><h3>Make it happen</h3><p>Collaborate, create, and bring something meaningful into the world.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let's make<br><em>good things.</em></h2></div>
+      <div class="contact-copy"><p>Whether you're looking for your next creative partner or have a question about a piece, we'd love to hear from you.</p><a class="button button-cream" href="mailto:hello@dribble.design">hello@dribble.design <span>↗</span></a></div>
+      <div class="contact-stamp">LET'S<br>CREATE<br>✳</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#">dribble<span>.</span></a>
+    <p>Independent by nature. Creative by choice.</p>
+    <span>© 2026 Dribble Marketplace</span>
+  </footer>
+
+  <dialog class="modal" id="contactModal">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h2 id="modalTitle">Say hello.</h2>
+    <p id="modalDescription">Tell us a little about what you're looking for.</p>
+    <form id="contactForm">
+      <label>Your name<input name="name" required placeholder="Your name"></label>
+      <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+      <label>Message<textarea name="message" required rows="3" placeholder="I'd love to talk about..."></textarea></label>
+      <button class="button button-dark" type="submit">Send inquiry <span>↗</span></button>
+    </form>
+    <p class="form-message" id="formMessage" role="status"></p>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
